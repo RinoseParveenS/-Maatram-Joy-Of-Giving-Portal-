@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maatram Joy of Giving Portal</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        /* Custom styles for relevance */
+        .category-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 200px; /* Uniform height */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border: none;
+            border-radius: 10px;
+        }
+        .category-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .education { background: linear-gradient(135deg, #f4f4f4, #d4edda); } /* Light green for learning */
+        .technology { background: linear-gradient(135deg, #f4f4f4, #cce5ff); } /* Light blue for tech */
+        .health { background: linear-gradient(135deg, #f4f4f4, #d1ecf1); } /* Light teal for health */
+        .financial { background: linear-gradient(135deg, #f4f4f4, #fff3cd); } /* Light yellow for finance */
+        .category-card a { text-decoration: none; color: inherit; }
+        .category-card a:hover { color: inherit; }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Explore Student Needs by Category</h1>
+        <div class="row g-4">
+            <!-- Education & Learning Tools -->
+            <div class="col-md-3">
+                <div class="card category-card education">
+                    <a href="education.html" class="stretched-link">
+                        <i class="bi bi-book display-4 mb-2"></i>
+                        <h5><a href="C:\Users\parve\OneDrive\Desktop\maatram web project\education.html" target="">Education & Learning Tools</a></h5>
+                        <p class="mb-0">Support textbooks, stationery, and study aids.</p>
+                    </a>
+                </div>
+            </div>
+            <!-- Technology & Gadgets -->
+            <div class="col-md-3">
+                <div class="card category-card technology">
+                    <a href="technology.html" class="stretched-link">
+                        <i class="bi bi-laptop display-4 mb-2"></i>
+                        <h5><a href="C:\Users\parve\OneDrive\Desktop\maatram web project\technology.html" target="">Technology & Gadgets</a></h5>
+                        <p class="mb-0">Help with laptops, printers, and digital tools.</p>
+                    </a>
+                </div>
+            </div>
+            <!-- Health & Medical -->
+            <div class="col-md-3">
+                <div class="card category-card health">
+                    <a href="health.html" class="stretched-link">
+                        <i class="bi bi-heart-pulse display-4 mb-2"></i>
+                        <h5><a href="C:\Users\parve\OneDrive\Desktop\maatram web project\health.html" target="">Health & Medical</a></h5>
+                        <p class="mb-0">Aid medicines, check-ups, and wellness needs.</p>
+                    </a>
+                </div>
+            </div>
+            <!-- Financial Support -->
+            <div class="col-md-3">
+                <div class="card category-card financial">
+                    <a href="financial.html" class="stretched-link">
+                        <i class="bi bi-cash-coin display-4 mb-2"></i>
+                        <h5><a href="C:\Users\parve\OneDrive\Desktop\maatram web project\financial.html" target="">Financial Support</a></h5>
+                        <p class="mb-0">Contribute to fees, funds, and emergencies.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Bootstrap JS (optional, for interactivity) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
